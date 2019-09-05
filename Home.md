@@ -2,6 +2,13 @@
 
 This is just a demonstration. Please see the ReadMe.md file.
 
+## Mardown Help and Cheat Sheets
+- [Markdown Guide](https://www.markdownguide.org/)
+- [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [Markdown - from inventor](https://github.com/PWA-GouldA/git-commands/wiki)
+
+- [Adrians's Version of this wiki](https://github.com/PWA-GouldA/git-commands/wiki)
+
 # MarkDown Examples
 
 # Heading 1
